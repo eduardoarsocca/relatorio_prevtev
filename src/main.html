@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório PrevTev 2025-2026</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="js/script.js" defer></script>
+</head>
+<body class="antialiased">
+
+    <nav class="bg-slate-900 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            
+            <div class="flex items-center gap-4">
+                
+                <img src="img/logo-svri-img.png" alt="Logo SVRI" class="h-12 w-auto object-contain">
+                
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight">Consultoria Estratégica</h1>
+                    <p class="text-xs text-slate-400">Inteligência Competitiva (Update: Q2 2026)</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex space-x-1 text-sm font-medium">
+                <button onclick="switchTab('sumario')" id="tab-sumario" class="tab-btn active px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Visão Geral</button>
+                <button onclick="switchTab('perfil')" id="tab-perfil" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Perfil dos usuários</button>
+                <button onclick="switchTab('utilizacao')" id="tab-utilizacao" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Dados de utilização</button>
+                <button onclick="switchTab('calculadoras')" id="tab-calculadoras" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Dados de consumo das Calculadorass</button>
+                <button onclick="switchTab('inovacao')" id="tab-inovacao" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Inovação</button>
+                
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-8 mt-4">
+
+        <!-- Seção de Visão Geral -->
+        <div id="sec-sumario" class="section-block">
+            <div class="mb-8">
+                <!-- Bloco de texto introdutório -->
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Visão Geral de utilização do aplicativo PREVTEV</h2>
+                <p class="text-slate-600 text-justify">O aplicativo PREVTEV foi desenvolvido para auxiliar profissionais da área cardiovascular na gestão dos pacientes e previsão de possíveis desfechos de tromboembolismo venoso profundo (TEV).</p>
+            </div>
+            
+            
+            <h3 class="text-xl font-semibold mb-4 flex items-center"><span class="text-2xl mr-2">🖩</span> Calculadoras disponíveis</h3>
+            <div class="grid md:grid-cols-2 gap-6 mb-12">
+                <!-- Bloco de apresentação das Calculadoras (Bloco 1)-->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-emerald-500">
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-emerald-500 font-bold mr-2 mt-1">🖩</span>
+                            <div>
+                                <strong class="block text-slate-800">Score de Caprini</strong>
+                                <span class="text-sm text-slate-600 text-justify">O Score de Caprini é uma ferramenta clínica que avalia o risco individual de Tromboembolismo Venoso (TEV) — como trombose venosa profunda e embolia pulmonar — principalmente em pacientes cirúrgicos.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-emerald-500 font-bold mr-2 mt-1">🖩</span>
+                            <div>
+                                <strong class="block text-slate-800">Score de Pádua</strong>
+                                <span class="text-sm text-slate-600 text-justify">O Score de Pádua é uma ferramenta clínica utilizada para avaliar o risco de Tromboembolismo Venoso (TEV) em pacientes clínicos hospitalizados, definindo a necessidade de tromboprofilaxia.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-emerald-500 font-bold mr-2 mt-1">🖩</span>
+                            <div>
+                                <strong class="block text-slate-800">Score ImproveDD</strong>
+                                <span class="text-sm text-slate-600 text-justify">O Score ImproveDD é uma ferramenta clínica que avalia o risco de Tromboembolismo Venoso (TEV) em pacientes clínicos hospitalizados. Ele combina o sistema de pontuação clássico do score Improve (que avalia variáveis de risco clínico) com a dosagem de D-dímero.</span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                </div>
+
+                <!-- Bloco de apresentação das Calculadoras (Bloco 2)-->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 border-t-4 border-t-emerald-500">
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-emerald-500 font-bold mr-2 mt-1">🖩</span>
+                            <div>
+                                <strong class="block text-slate-800">Improve Bleeding</strong>
+                                <span class="text-sm text-slate-600 text-justify">O IMPROVE Bleeding Score é uma ferramenta clínica validada que avalia o risco de sangramento maior ou clinicamente relevante em pacientes internados. Ele calcula a pontuação com base em fatores de risco individuais para determinar a segurança e a necessidade de ajustar a terapia anticoagulante ou a profilaxia de tromboembolismo venoso.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-emerald-500 font-bold mr-2 mt-1">🖩</span>
+                            <div>
+                                <strong class="block text-slate-800">Score RCOG</strong>
+                                <span class="text-sm text-slate-600 text-justify">O Score RCOG (do Royal College of Obstetricians and Gynaecologists) é uma ferramenta de avaliação clínica essencial na obstetrícia. Ele serve para estratificar o risco de Tromboembolismo Venoso (TEV) em gestantes e puérperas, guiando a tomada de decisão para a profilaxia com anticoagulantes.</span>
+                            </div>
+                        </li>
+                        
+                    </ul>
+                    
+                </div>
+            </div>
+
+
+            
+          
+
+                          
+
+            <!-- Bloco de comparação das calculadoras -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                <h3 class="text-xl font-semibold mb-6">Visão Geral das Calculadoras</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700">
+                                <th class="p-4 border-b font-semibold">Calculadora</th>
+                                <th class="p-4 border-b font-semibold">Interpretação</th>
+                                <th class="p-4 border-b font-semibold text-blue-700">Sobre o desenvolvimento do score</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-slate-50 transition">
+                                <td class="p-4 font-medium text-slate-800">Caprini</td>
+                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                            </tr>
+                            <tr class="border-b hover:bg-slate-50 transition">
+                                <td class="p-4 font-medium text-slate-800">Pádua</td>
+                                <td class="p-4 text-slate-600 text-justify">
+                                    <p>● Score ≥4 pontos: Profilaxia farmacológica é indicada.</p>
+                                    <p> </p>
+                                    <p> </p>
+                                    <p>● Score <4 pontos: Profilaxia farmacológica não é indicada. Considerar o uso de profilaxia mecânica.</p>
+                                </td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">
+                                    <p>O Escore de Pádua foi desenvolvido para solucionar um desafio prático: ajudar os médicos a decidirem quais pacientes internados (clínica médica) precisam receber prevenção contra o tromboembolismo venoso (TEV).</p>
+                                    <p>Embora saiba-se que pacientes hospitalizados têm alto risco de TEV (representando até 75% dos casos associados a internações), avaliar mentalmente o peso e a interação de múltiplos fatores de risco simultâneos — como idade avançada, câncer ativo, infecções e imobilidade — é complexo.</p>
+                                    <p>Portanto, a ferramenta foi criada para quantificar esse risco de forma objetiva, orientando a decisão médica ao identificar quais pacientes apresentam um risco "suficiente" que justifique a prescrição da tromboprofilaxia.</p>
+                                </td>
+                            </tr>
+                            <tr class="border-b hover:bg-slate-50 transition">
+                                <td class="p-4 font-medium text-slate-800">ImproveDD</td>
+                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                            </tr>
+                            <tr class="border-b hover:bg-slate-50 transition">
+                                <td class="p-4 font-medium text-slate-800">Improve Bleeding</td>
+                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="p-4 font-medium text-slate-800">RCOG</td>
+                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção de Dados de Acesso e Utilização -->
+        <div id="sec-utilizacao" class="section-block hidden">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Dados de Acesso e Utilização</h2>
+                <p class="text-slate-600">Os dados de acesso e utilização fornecem insights sobre como a divulgação e aceitabilidade do aplicativo tanto na comunidade médica quanto entre os pacientes, auxiliando na identificação de áreas de melhoria e oportunidades de engajamento.</p>
+            </div>
+        
+
+            <!-- Bloco do gráfico de linhas para análise de série temporal de consumo do aplicativo -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Análise de Série Temporal de Consumo</h3>
+                <p class="text-slate-600 text-justify mb-4">A análise de série temporal de consumo do aplicativo PREVTEV revela padrões sazonais e tendências de adoção ao longo do tempo. Observamos picos significativos de uso durante campanhas de conscientização sobre tromboembolismo venoso (TEV) e eventos médicos relacionados, indicando que a divulgação em momentos estratégicos pode impulsionar a utilização. Além disso, a análise sugere que a adoção do aplicativo está crescendo consistentemente, com um aumento notável após a implementação de melhorias na interface e funcionalidades adicionais.</p>
+            </div>
+            <div class="chart-container">
+                <!-- configuração dos valores no arquivo JS (script.js) -> lineChart -->
+                <canvas id="timeSeriesChart"></canvas>
+            </div>
+             
+
+            
+        </div>
+
+        <!--Bloco Perfil dos usuários-->
+        <div id="sec-perfil" class="section-block ">
+            <div class="mb-8">
+                <div class="section-header">
+                    <h2 class="section-title">Perfil dos Usuários</h2>
+                    <p class="section-subtitle">O Aplicativo PREVTEV foi desenvolvido para atender as necessidades específicas tanto dos profissionais da saúde, quanto dos pacientes, garantindo uma experiência transparente e eficiente dos dados.</p>
+                </div>
+
+                <!-- Bloco de gráfico de pizza de perfil do usuário (medico vs não-médico)-->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Perfil dos usuários</h3>
+                <p class="text-slate-600 text-justify mb-4">AInda não sei o que falar.</p>
+            </div>
+            <div class="chart-container">
+                <!-- configuração dos valores no arquivo JS (script.js) -> lineChart -->
+                <canvas id="userProfileChart"></canvas>
+            </div>
+
+            <!-- adicionar linhas em branco para dar espaço-->
+
+
+        
+            <div class="mb-8">
+                <div class="section-header">
+                    <h2 class="section-title">Preenchimento dos dados</h2>
+                </div>
+
+                <!-- Bloco de gráfico de barras empilhadas de preenchimento dos dados por tipo de usuário -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Preenchimento dos dados por tipo de usuário</h3>
+                <p class="text-slate-600 text-justify mb-4">A análise do preenchimento dos dados permite identificar quais grupos de usuários estão fornecendo informações completas e quais podem necessitar de orientação adicional.</p>
+            </div>
+            <div class="chart-container">
+                <!-- configuração dos valores no arquivo JS (script.js) -> userProfileComparisonChart -->
+                <canvas id="userProfileComparisonChart"></canvas>
+            </div>
+
+                
+
+                        
+            </div>
+        </div>
+        
+
+        <!-- Seção de Modelos de calculadoras -->
+        <div id="sec-calculadoras" class="section-block hidden">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Consumo</h2>
+                <p class="text-slate-600">O consumo de cada uma das calculadoras é monitorado para fornecer insights sobre a utilização e a eficiência das ferramentas disponíveis.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Dados de Consumo das Calculadoras</h3>
+                <p class="text-slate-600 text-justify mb-4">A análise dos dados de consumo das calculadoras do aplicativo PREVTEV revela quais ferramentas são mais utilizadas pelos usuários, permitindo identificar as preferências e necessidades específicas da comunidade médica. Observamos que a Calculadora de Caprini é a mais acessada, seguida pela Calculadora de Pádua, indicando uma maior demanda por avaliações de risco em pacientes cirúrgicos. Esses insights são fundamentais para orientar futuras melhorias e personalizações no aplicativo, garantindo que ele continue atendendo às expectativas dos usuários e promovendo uma gestão eficaz do tromboembolismo venoso (TEV).</p>
+            </div>
+            <!-- inserir uma tabela com os dados de consumo das calculadoras -->
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">Dados de Consumo absoluto das Calculadoras</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-slate-100 text-slate-700">
+                            <th class="p-4 border-b font-semibold">Calculadora</th>
+                            <th class="p-4 border-b font-semibold">Número de Acessos</th>
+                            <th class="p-4 border-b font-semibold">Porcentagem do Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b hover:bg-slate-50 transition">
+                            <td class="p-4 font-medium text-slate-800">Caprini</td>
+                            <td class="p-4 text-slate-600">940</td>
+                            <td class="p-4 text-slate-600">58,7%</td>
+                        </tr>
+                        <tr class="border-b hover:bg-slate-50 transition">
+                            <td class="p-4 font-medium text-slate-800">RCOG</td>
+                            <td class="p-4 text-slate-600">367</td>
+                            <td class="p-4 text-slate-600">22,9%</td>
+                        </tr>
+                        <tr class="border-b hover:bg-slate-50 transition">
+                            <td class="p-4 font-medium text-slate-800">Pádua</td>
+                            <td class="p-4 text-slate-600">174</td>
+                            <td class="p-4 text-slate-600">10,8%</td>
+                        </tr>
+                        <tr class="border-b hover:bg-slate-50 transition">
+                            <td class="p-4 font-medium text-slate-800">Improve Bleeding</td>
+                            <td class="p-4 text-slate-600">112</td>
+                            <td class="p-4 text-slate-600">7,2%</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-medium text-slate-800">ImproveDD</td>
+                            <td class="p-4 text-slate-600">7</td>
+                            <td class="p-4 text-slate-600">0,4%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        
+
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-6 mt-12 text-center text-sm">
+        <!-- Bloco de rodapé -->
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/svriglobal/" target="_blank" rel="noopener noreferrer">
+            <img width="50" height="50" src="img/logo-facebook-img.png" alt="Facebook">
+        </a>
+
+        <a href="https://www.instagram.com/science.valley/" target="_blank" rel="noopener noreferrer">
+            <img width="50" height="50" src="img/logo-instagram-img.png" alt="Instagram">
+        </a>
+
+        <a href="https://www.linkedin.com/company/svriglobal/" target="_blank" rel="noopener noreferrer">
+            <img width="50" height="50" src="img/logo-linkedin-img.png" alt="LinkedIn">
+        </a>
+    </div>
+
+
+        <!--Fim do bloco de rodapé-->
+        <p>Mapeamento Estratégico 2024-2026 </p>
+        <p>© Copyright 2026 by Science Valley Research Institute. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
