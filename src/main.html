@@ -32,8 +32,7 @@
                 <button onclick="switchTab('sumario')" id="tab-sumario" class="tab-btn active px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Visão Geral</button>
                 <button onclick="switchTab('perfil')" id="tab-perfil" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Perfil dos usuários</button>
                 <button onclick="switchTab('utilizacao')" id="tab-utilizacao" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Dados de utilização</button>
-                <button onclick="switchTab('calculadoras')" id="tab-calculadoras" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Dados de consumo das Calculadorass</button>
-                <button onclick="switchTab('inovacao')" id="tab-inovacao" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Inovação</button>
+                <button onclick="switchTab('calculadoras')" id="tab-calculadoras" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Calculadoras</button>
                 
             </div>
         </div>
@@ -104,18 +103,18 @@
                     
                 </div>
             </div>
-
-
-            
-          
-
                           
 
             <!-- Bloco de comparação das calculadoras -->
             <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
                 <h3 class="text-xl font-semibold mb-6">Visão Geral das Calculadoras</h3>
-                <div class="overflow-x-auto">
-                    <table class="w-full text-left border-collapse">
+                <div class="overflow-x-auto"> <!---->
+                    <table class="w-full min-w-[1100px] text-left border-collapse table-fixed">
+                        <colgroup>
+                            <col class="w-[20%]">
+                            <col class="w-[40%]">
+                            <col class="w-[40%]">
+                        </colgroup>
                         <thead>
                             <tr class="bg-slate-100 text-slate-700">
                                 <th class="p-4 border-b font-semibold">Calculadora</th>
@@ -126,16 +125,81 @@
                         <tbody>
                             <tr class="border-b hover:bg-slate-50 transition">
                                 <td class="p-4 font-medium text-slate-800">Caprini</td>
-                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
-                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                                <td class="p-4 text-slate-600 text-justify">
+
+                                    <ul class="list-inside pl-5 mt-1 space-y-1">
+                                        <li style="font-weight: 800;">
+                                            Escore 0 (Baixo risco):
+                                        </li>
+                                    </ul>
+                                    <ul class="list-inside pl-10 mt-1 space-y-1">
+                                        <li style="font-weight: 400;">Deambulação frequente precoce isolada ou profilaxia mecânica (dispositivos de compressão pneumática ou meias de compressão graduadas) durante a hospitalização.</li>
+                                    </ul>
+
+                                    <ul class="list-inside pl-5 mt-1 space-y-1">
+                                        <li style="font-weight: 800;">
+                                            Escore 1-4 (Risco baixo a moderado):
+                                        </li>
+                                    </ul>
+                                    <ul class="list-inside pl-10 mt-1 space-y-1">
+                                        <li style="font-weight: 400;">Profilaxia mecânica com dispositivos de compressão pneumática ± meias de compressão graduadas durante a hospitalização.</li>
+                                    </ul>
+
+                                    <ul class="list-inside pl-5 mt-1 space-y-1">
+                                        <li style="font-weight: 800;">
+                                            Escore 5-6 (Alto risco):
+                                        </li>
+                                    </ul>
+                                    <ul class="list-inside pl-10 mt-1 space-y-1">
+                                        <li style="font-weight: 400;">Dispositivos de compressão pneumática e considerar a heparina de baixa dose ou heparina de baixo peso molecular (LMWH) por 7-10 dias no total.</li>
+                                    </ul>
+
+                                    <ul class="list-inside pl-5 mt-1 space-y-1">
+                                        <li style="font-weight: 800;">
+                                            Escore 7-8 (Alto risco):
+                                        </li>
+                                    </ul>
+                                    <ul class="list-inside pl-10 mt-1 space-y-1">
+                                        <li style="font-weight: 400;">Dispositivos de compressão pneumática mais heparina de baixa dose ou LMWH por 7-10 dias no total.</li>
+                                    </ul>
+
+                                    <ul class="list-inside pl-5 mt-1 space-y-1">
+                                        <li style="font-weight: 800;">
+                                            Escore ≥ 9 (Risco Muito Alto):
+                                        </li>
+                                    </ul>
+                                    <ul class="list-inside pl-10 mt-1 space-y-1">
+                                        <li style="font-weight: 400;">Dispositivos de compressão pneumática mais heparina de baixa dose ou LMWH por 30 dias no total.</li>
+                                    </ul>
+
+                                </td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">
+                                    <p>
+                                        Devido a insuficiência de diretrizes genéricas e ensaios clínicos, cujos critérios rígidos excluiam a complexidade dos pacientes reais, verificou-se a necessidade de desenvolver um escore específico.
+                                    </p> 
+                                    <p>
+                                        Diante deste cenário o Dr. Joseph Caprini compreendeu que o risco de tromboembolismo venoso é dinâmico e resulta da soma ponderada de múltiplos fatores individuais. Sua intenção foi estruturar um modelo detalhado que permitisse a personalização da profilaxia, garantindo proteção robusta para indivíduos de alto risco e evitando os perigos de sangramento desnecessários em pacientes de baixo risco.
+                                    </p>
+                                </td>
                             </tr>
                             <tr class="border-b hover:bg-slate-50 transition">
                                 <td class="p-4 font-medium text-slate-800">Pádua</td>
-                                <td class="p-4 text-slate-600 text-justify">
-                                    <p>● Score ≥4 pontos: Profilaxia farmacológica é indicada.</p>
-                                    <p> </p>
-                                    <p> </p>
-                                    <p>● Score <4 pontos: Profilaxia farmacológica não é indicada. Considerar o uso de profilaxia mecânica.</p>
+                                <td class="p-4 text-slate-600 text-justify">                                    
+                                    <ul>
+                                        <li style="font-weight: 800;">Escore &ge; 4 pontos:
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">
+                                                    Profilaxia farmacológica é indicada.
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li style="font-weight: 800;">Escore &lt; 4 pontos:
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Profilaxia farmacológica não é indicada.</li>
+                                                <li style="font-weight: 400;">Considerar o uso de profilaxia mecânica.</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
                                 </td>
                                 <td class="p-4 text-blue-700 font-medium text-justify">
                                     <p>O Escore de Pádua foi desenvolvido para solucionar um desafio prático: ajudar os médicos a decidirem quais pacientes internados (clínica médica) precisam receber prevenção contra o tromboembolismo venoso (TEV).</p>
@@ -145,18 +209,150 @@
                             </tr>
                             <tr class="border-b hover:bg-slate-50 transition">
                                 <td class="p-4 font-medium text-slate-800">ImproveDD</td>
-                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
-                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                                <td class="p-4 text-slate-600 text-justify">
+                                    <ul class="list-inside pl-5 mt-1 space-y-1">
+                                        <li style="font-weight: 800;">
+                                            Escore < 2 pontos:
+                                        </li>
+                                    </ul>
+                                    <ul class="list-inside pl-10 mt-1 space-y-1">
+                                        <li style="font-weight: 400;">
+                                            O paciente está em maior risco para o TEV. Iniciar a profilaxia farmacológica (por exemplo, heparina de baixo peso molecular) ou mecânica (por exemplo, meias de compressão, compressão pneumática intermitente).
+
+                                        </li>
+                                    </ul>
+                                    
+                                    <ul class="list-inside pl-5 mt-1 space-y-1">
+                                        <li style="font-weight: 800;">
+                                            Escore ≥ 2 pontos:
+                                        </li>
+                                    </ul>
+                                    <ul class="list-inside pl-10 mt-1 space-y-1">
+                                        <li style="font-weight: 400;">
+                                            O paciente está em baixo risco para o TEV. Não é garantida trombofilaxia farmacológica. A deambulação precoce com ou sem profilaxia mecânica pode ser apropriada 
+                                        </li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">
+                                    <p>
+                                        O escore IMPROVEDD foi criado para aprimorar a estratificação de risco de tromboembolismo venoso (TEV) em pacientes clínicos hospitalizados.
+                                    </p>
+                                    <p>
+                                        Embora o escore IMPROVE original já fosse amplamente validado, ele baseava-se exclusivamente em variáveis clínicas, o que por vezes limitava a identificação precisa de determinados subgrupos de pacientes sob risco. Diante disso, os criadores buscaram agregar valor prognóstico ao modelo existente incorporando um marcador biológico ativo da fibrinólise: o D-dímero (especificamente quando apresenta valores iguais ou superiores a duas vezes o limite superior da normalidade).
+                                    </p>
+                                </td>
                             </tr>
                             <tr class="border-b hover:bg-slate-50 transition">
                                 <td class="p-4 font-medium text-slate-800">Improve Bleeding</td>
-                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
-                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                                <td class="p-4 text-slate-600 text-justify">                                    
+                                    <ul>
+                                        <li style="font-weight: 800;">Gestantes
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Escore < 7 pontos:
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Proceda à terapia anticoagulação, se indicado, e monitoramento de rotina. </li>
+                                            </ul>
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Escore ≥ 7 pontos:
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Evitar terapia com anticoagulantes sempre que possível. Considerar intervenções não farmacológicas. Se a terapia anticoagulante se mostrar necessária, abordar quaisquer fatores de risco de sangramento modificáveis e monitorar de perto os eventos hemorrágicos. </li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">
+                                    <p>
+                                        O escore IMPROVE Bleeding foi criado principalmente para mitigar o receio dos médicos em relação ao risco de sangramento, que historicamente era o principal motivo para a subutilização da profilaxia química contra o tromboembolismo venoso (TEV) em pacientes clínicos hospitalizados.
+                                    </p>
+                                    <p>
+                                        Embora houvesse diretrizes claras para a prevenção do TEV, a ausência de uma ferramenta padronizada para quantificar o risco hemorrágico gerava grande insegurança na prescrição de anticoagulantes. O escore foi desenvolvido para identificar e ponderar os fatores clínicos presentes no momento da admissão hospitalar que estivessem diretamente associados a episódios de sangramento intra-hospitalar.
+                                    </p>
+                                </td>
                             </tr>
                             <tr class="hover:bg-slate-50 transition">
                                 <td class="p-4 font-medium text-slate-800">RCOG</td>
-                                <td class="p-4 text-slate-600 text-justify">INTERPRETAÇÃO</td>
-                                <td class="p-4 text-blue-700 font-medium text-justify">SOBRE O DESENVOLVIMENTO DO SCORE</td>
+                                <td class="p-4 text-slate-600 text-justify">                                    
+                                    <ul>
+                                        <li style="font-weight: 800;">Gestantes
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Escore &ge; 4 pontos:
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Considerar tromboprofilaxia a partir do primeiro trimestre de gestação.</li>
+                                            </ul>
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Escore = 3 pontos:
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Considerar tromboprofilaxia a partir da 28ª semana de gestação.</li>
+                                            </ul>
+
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Escore &lt; 3 pontos:
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Não necessita de profilaxia na fase gestacional, apenas monitoramento.</li>
+                                            </ul>
+
+
+
+
+
+
+                                        </li>
+                                            
+                                        <li style="font-weight: 800;"> Puérperas
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Condições de Alto Risco:
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Mulheres com histórico prévio de Tromboembolismo Venoso (TEV) e outras condições de alto risco devem receber profilaxia por pelo menos 6 semanas após o parto. Se a mulher mantiver mais de 3 fatores de risco ou apresentar fatores persistentes (como internação prolongada), a extensão da profilaxia (para além de 10 dias) também deve ser considerada</li>
+                                            </ul>
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Escore &gt; 2 pontos (Risco intermediário):
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">A tromboprofilaxia deve ser considerada por pelo menos 10 dias após o parto.</li>
+                                            </ul>
+
+                                            <ul class="list-inside pl-5 mt-1 space-y-1">
+                                                <li style="font-weight: 800;">
+                                                    Escore &lt; 2 pontos (Baixo Risco):
+                                                </li>
+                                            </ul>
+                                            <ul class="list-inside pl-10 mt-1 space-y-1">
+                                                <li style="font-weight: 400;">Mulheres com menos de dois fatores de risco recebem apenas a indicação de mobilização precoce e hidratação adequada.</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 text-blue-700 font-medium text-justify">
+                                    <p>
+                                        O tromboembolismo venoso (TEV) é uma das maiores causas de morte materna direta evitável durante a gestação e o puerpério.
+                                    </p>
+                                    <p>
+                                        A gravidez gera um estado fisiológico de hipercoagulabilidade e estase venosa, elevando o risco de trombose em até 60 vezes no pós-parto. Como os modelos de estratificação tradicionais (como Caprini ou Padua) não capturavam com precisão os fatores de risco obstétricos e do parto (como cesariana, hemorragia pós-parto, pré-eclâmpsia e trabalho de parto prolongado), havia a necessidade de uma ferramenta específica para esse público.
+                                    </p>
+                                    <p>
+                                        Desta forma, o escore foi desenvolvido para padronizar uma avaliação de risco dinâmica em múltiplos momentos da gestação (no início do pré-natal, na 28ª semana, em internações e logo após o parto), direcionando de forma segura a profilaxia farmacológica para prevenir desfechos fatais.
+                                    </p>
+                                </td>
                             </tr>
                         </tbody>
                     </table>
@@ -196,8 +392,9 @@
 
                 <!-- Bloco de gráfico de pizza de perfil do usuário (medico vs não-médico)-->
                 <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
-                <h3 class="text-xl font-semibold mb-4">Perfil dos usuários</h3>
-                <p class="text-slate-600 text-justify mb-4">AInda não sei o que falar.</p>
+                    <h3 class="text-xl font-semibold mb-4">Perfil dos usuários</h3>
+                    <p class="text-slate-600 text-justify mb-4">A análise de perfil de usuários, sendo eles os profissionais da área de saúde ou aqueles que não estão diretamente ligados à área da saúde (Não profissionais da saúde), permite compreender melhor as necessidades e comportamentos de cada grupo, auxiliando na gestão de esforços e na personalização de estratégias de engajamento.</p>
+                </div>
             </div>
             <div class="chart-container">
                 <!-- configuração dos valores no arquivo JS (script.js) -> lineChart -->
@@ -215,9 +412,9 @@
 
                 <!-- Bloco de gráfico de barras empilhadas de preenchimento dos dados por tipo de usuário -->
                 <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
-                <h3 class="text-xl font-semibold mb-4">Preenchimento dos dados por tipo de usuário</h3>
-                <p class="text-slate-600 text-justify mb-4">A análise do preenchimento dos dados permite identificar quais grupos de usuários estão fornecendo informações completas e quais podem necessitar de orientação adicional.</p>
-            </div>
+                    <h3 class="text-xl font-semibold mb-4">Preenchimento dos dados por tipo de usuário</h3>
+                    <p class="text-slate-600 text-justify mb-4">A análise do preenchimento dos dados permite identificar quais grupos de usuários estão fornecendo informações completas e quais podem necessitar de orientação adicional.</p>
+                </div>
             <div class="chart-container">
                 <!-- configuração dos valores no arquivo JS (script.js) -> userProfileComparisonChart -->
                 <canvas id="userProfileComparisonChart"></canvas>
@@ -232,57 +429,83 @@
 
         <!-- Seção de Modelos de calculadoras -->
         <div id="sec-calculadoras" class="section-block hidden">
+
             <div class="mb-8">
-                <h2 class="text-3xl font-bold text-slate-800 mb-2">Consumo</h2>
-                <p class="text-slate-600">O consumo de cada uma das calculadoras é monitorado para fornecer insights sobre a utilização e a eficiência das ferramentas disponíveis.</p>
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Dados de Acesso e Utilização</h2>
+                <p class="text-slate-600">Os dados de acesso e utilização fornecem insights sobre como a divulgação e aceitabilidade do aplicativo tanto na comunidade médica quanto entre os pacientes, auxiliando na identificação de áreas de melhoria e oportunidades de engajamento.</p>
             </div>
-            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
-                <h3 class="text-xl font-semibold mb-4">Dados de Consumo das Calculadoras</h3>
-                <p class="text-slate-600 text-justify mb-4">A análise dos dados de consumo das calculadoras do aplicativo PREVTEV revela quais ferramentas são mais utilizadas pelos usuários, permitindo identificar as preferências e necessidades específicas da comunidade médica. Observamos que a Calculadora de Caprini é a mais acessada, seguida pela Calculadora de Pádua, indicando uma maior demanda por avaliações de risco em pacientes cirúrgicos. Esses insights são fundamentais para orientar futuras melhorias e personalizações no aplicativo, garantindo que ele continue atendendo às expectativas dos usuários e promovendo uma gestão eficaz do tromboembolismo venoso (TEV).</p>
-            </div>
-            <!-- inserir uma tabela com os dados de consumo das calculadoras -->
-            <h2 class="text-2xl font-bold text-slate-800 mb-4">Dados de Consumo absoluto das Calculadoras</h2>
-            <div class="overflow-x-auto">
-                <table class="w-full text-left border-collapse">
+            <div class="calculadoras-table-wrap">
+                <table class="w-full text-left border-collapse calculadoras-table">
                     <thead>
                         <tr class="bg-slate-100 text-slate-700">
-                            <th class="p-4 border-b font-semibold">Calculadora</th>
-                            <th class="p-4 border-b font-semibold">Número de Acessos</th>
-                            <th class="p-4 border-b font-semibold">Porcentagem do Total</th>
+                            <th class="p-4 border-b font-semibold text-sm w-[20%] text-center">Calculadora</th>
+                            <th class="p-4 border-b font-semibold text-sm w-[15%] text-center">Número de Acessos</th>
+                            <th class="p-4 border-b font-semibold text-sm w-[15%] text-center">Porcentagem do Total</th>
+                            <th class="p-4 border-b font-semibold text-sm w-[50%] text-center">Referência</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr class="border-b hover:bg-slate-50 transition">
-                            <td class="p-4 font-medium text-slate-800">Caprini</td>
-                            <td class="p-4 text-slate-600">940</td>
-                            <td class="p-4 text-slate-600">58,7%</td>
-                        </tr>
-                        <tr class="border-b hover:bg-slate-50 transition">
-                            <td class="p-4 font-medium text-slate-800">RCOG</td>
-                            <td class="p-4 text-slate-600">367</td>
-                            <td class="p-4 text-slate-600">22,9%</td>
-                        </tr>
-                        <tr class="border-b hover:bg-slate-50 transition">
-                            <td class="p-4 font-medium text-slate-800">Pádua</td>
-                            <td class="p-4 text-slate-600">174</td>
-                            <td class="p-4 text-slate-600">10,8%</td>
-                        </tr>
-                        <tr class="border-b hover:bg-slate-50 transition">
-                            <td class="p-4 font-medium text-slate-800">Improve Bleeding</td>
-                            <td class="p-4 text-slate-600">112</td>
-                            <td class="p-4 text-slate-600">7,2%</td>
-                        </tr>
-                        <tr class="hover:bg-slate-50 transition">
-                            <td class="p-4 font-medium text-slate-800">ImproveDD</td>
-                            <td class="p-4 text-slate-600">7</td>
-                            <td class="p-4 text-slate-600">0,4%</td>
-                        </tr>
+                    <tr class="border-b hover:bg-slate-50 transition">
+                        <td class="p-4 font-medium text-slate-800 text-sm ">Escore de Caprini para Tromboembolismo Venoso (2005)</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">940</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">58,7%</td>
+                        <td class="p-4 text-slate-500 text-sm text-justify">
+                            <a href="https://pubmed.ncbi.nlm.nih.gov/15900257/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 hover:underline text-sm">
+                                Caprini JA. Thrombosis risk assessment as a guide to quality patient care. Dis Mon. 2005 Feb-Mar;51(2-3):70-8. doi: 10.1016/j.disamonth.2005.02.003. PMID: 15900257.
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-slate-50 transition">
+                        <td class="p-4 font-medium text-slate-800 text-sm">Royal College of Obstetricians and Gynaecologists (RCOG)</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">367</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">22,9%</td>
+                        <td class="p-4 text-slate-500 text-sm text-justify">
+                            <a href="https://www.rcog.org.uk/media/qejfhcaj/gtg-37a.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 hover:underline text-sm">
+                                Royal College of Obstetricians and Gynaecologists. Thromboprophylaxis in obstetric patients. Green-top Guideline No. 37a. London: RCOG; 2015 [amended 2023].
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-slate-50 transition">
+                        <td class="p-4 font-medium text-slate-800 text-sm">Escore de Previsão de Pádua para Risco de TEV</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">174</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">10,8%</td>
+                        <td class="p-4 text-slate-500 text-sm text-justify">
+                            <a href="https://pubmed.ncbi.nlm.nih.gov/20738765/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 hover:underline text-sm">
+                                Barbar S, Noventa F, Rossetto V, Ferrari A, Brandolin B, Perlati M, De Bon E, Tormene D, Pagnan A, Prandoni P. A risk assessment model for the identification of hospitalized medical patients at risk for venous thromboembolism: the Padua Prediction Score. J Thromb Haemost. 2010 Nov;8(11):2450-7. doi: 10.1111/j.1538-7836.2010.04044.x. PMID: 20738765.
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-slate-50 transition">
+                        <td class="p-4 font-medium text-slate-800 text-sm">Escore de Risco de Sangramento:Improve Bleeding</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">112</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">7,2%</td>
+                        <td class="p-4 text-slate-500 text-sm text-justify">
+                            <a href="https://pubmed.ncbi.nlm.nih.gov/20453069/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 hover:underline text-sm">
+                                Decousus H, Tapson VF, Bergmann JF, Chong BH, Froehlich JB, Kakkar AK, Merli GJ, Monreal M, Nakamura M, Pavanello R, Pini M, Piovella F, Spencer FA, Spyropoulos AC, Turpie AG, Zotz RB, Fitzgerald G, Anderson FA; IMPROVE Investigators. Factors at admission associated with bleeding risk in medical patients: findings from the IMPROVE investigators. Chest. 2011 Jan;139(1):69-79. doi: 10.1378/chest.09-3081. Epub 2010 May 7. PMID: 20453069.
+                            </a>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-medium text-slate-800 text-sm">Escore de Risco de tromboembolismo venoso (TEV): ImproveDD </td>
+                        <td class="p-4 text-slate-600 text-sm text-center">7</td>
+                        <td class="p-4 text-slate-600 text-sm text-center">0,4%</td>
+                        <td class="p-4 text-slate-500 text-sm text-justify">
+                            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6524839/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 hover:underline text-sm">
+                                Gibson CM, Spyropoulos AC, Cohen AT, Hull RD, Goldhaber SZ, Yusen RD, Hernandez AF, Korjian S, Daaboul Y, Gold A, Harrington RA, Chi G. The IMPROVEDD VTE Risk Score: Incorporation of D-Dimer into the IMPROVE Score to Improve Venous Thromboembolism Risk Stratification. TH Open. 2017 Jun 28;1(1):e56-e65. doi: 10.1055/s-0037-1603929. PMID: 31249911; PMCID: PMC6524839.
+                            </a>
+                        </td>
+                    </tr>
                     </tbody>
                 </table>
             </div>
+
+            
+             
+
+            
         </div>
 
-        
+                  
 
 
     </main>
