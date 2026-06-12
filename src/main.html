@@ -35,6 +35,7 @@
                 <button onclick="switchTab('calculadoras')" id="tab-calculadoras" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Calculadoras</button>
                 <button onclick="switchTab('regional')" id="tab-regional" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Frequência por Região</button>
                 <button onclick="switchTab('especialidades')" id="tab-especialidades" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Especialidades</button>
+                <button onclick="switchTab('escore-caprini')" id="tab-escore-caprini" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Escore Caprini</button>
                 <button onclick="switchTab('referenciadores')" id="tab-referenciadores" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Referenciadores</button>
                 <button onclick="switchTab('instituicoes')" id="tab-instituicoes" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Instituições</button>
                 
@@ -539,6 +540,107 @@
             </div>
             <div class="chart-container" style="height:460px; max-height:500px;">
                 <canvas id="especialidadesChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Seção Escore Caprini -->
+        <div id="sec-escore-caprini" class="section-block hidden">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Escore Caprini</h2>
+                <p class="text-slate-600 text-justify">Avaliação dos riscos associados ao tromboembolismo venoso em pacientes. Uma visão geral dos resultados obtidos com a aplicação do Escore Caprini na população estudada via aplicativo PREVTEV.</p>
+            </div>
+
+            <div class="space-y-10">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Análise de série temporal de uso da calculadora Caprini</h2>
+                    <img src="img/figura1 - análise de série temporal de uso da calculadora Caprini.png" alt="Figura 1 - Análise de série temporal de uso da calculadora Caprini" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 1"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Perfil etário dos pacientes avaliados com o Escore Caprini</h2>
+                    <img src="img/figura2 - distribuição por faixa etária - gráfico de barras geral.png" alt="Figura 2 - Perfil etário dos pacientes avaliados com o Escore Caprini" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 2"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Distribuição dos resultados do Escore Caprini por faixa etária</h2>
+                    <img src="img/figura3 distribuição dos resultado do escore caprini por faixa etária - barras empilhadas- .png" alt="Figura 3 - Distribuição dos resultados do Escore Caprini por faixa etária" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 3"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Evolução do perfil de risco Caprini ao longo do tempo para pacientes ≤ 40 anos</h2>
+                    <img src="img/figura4 distribuição dos resultado (40-) do escore caprini por faixa etária - barras empilhadas- .png" alt="Figura 4 - Evolução do perfil de risco Caprini ao longo do tempo para pacientes ≤ 40 anos" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 4"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Evolução do perfil de risco Caprini ao longo do tempo para pacientes 41-60 anos</h2>
+                    <img src="img/figura5 distribuição dos resultado (41-60) do escore caprini por faixa etária - barras empilhadas- .png" alt="Figura 5 - Evolução do perfil de risco Caprini ao longo do tempo para pacientes 41-60 anos" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 5"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Evolução do perfil de risco Caprini ao longo do tempo para pacientes 61-74 anos</h2>
+                    <img src="img/figura6 distribuição dos resultado (61-74) do escore caprini por faixa etária - barras empilhadas- .png" alt="Figura 6 - Evolução do perfil de risco Caprini ao longo do tempo para pacientes 61-74 anos" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 6"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Evolução do perfil de risco Caprini ao longo do tempo para pacientes ≥ 75 anos</h2>
+                    <img src="img/figura7 distribuição dos resultado (75+) do escore caprini por faixa etária - barras empilhadas- .png" alt="Figura 7 - Evolução do perfil de risco Caprini ao longo do tempo para pacientes ≥ 75 anos" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 7"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Perfil de gênero dos pacientes avaliados com o Escore Caprini</h2>
+                    <img src="img/Figura 8 - Distribuição por gênero dos pacientes.png" alt="Figura 8 - Perfil de gênero dos pacientes avaliados com o Escore Caprini" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 8"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Distribuição dos resultados do Escore Caprini por sexo</h2>
+                    <img src="img/Figura 9 - Distribuição por genero e resultado do escore de caprini.png" alt="Figura 9 - Distribuição dos resultados do Escore Caprini por sexo" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 9"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Distribuição do tipo de cirurgia dos pacientes avaliados com o Escore Caprini</h2>
+                    <img src="img/figura10 - distribuição por tipo de cirurgia.png" alt="Figura 10 - Distribuição do tipo de cirurgia dos pacientes avaliados com o Escore Caprini" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 10"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Distribuição dos resultados do Escore Caprini por tipo de cirurgia</h2>
+                    <img src="img/Figura 11 - Distribuição por tipo de cirurgia e resultado do escore de caprini.png" alt="Figura 11 - Distribuição dos resultados do Escore Caprini por tipo de cirurgia" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 11"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Avaliação de mobilidade dos pacientes avaliados com o Escore Caprini</h2>
+                    <img src="img/Figura 12 - distribuição por perfil de mobilidade.png" alt="Figura 12 - Avaliação de mobilidade dos pacientes avaliados com o Escore Caprini" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 12"></textarea>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h2 class="text-2xl font-semibold text-slate-800 mb-4">Distribuição dos resultados do Escore Caprini por perfil de mobilidade</h2>
+                    <img src="img/Figura 13 - distribuição por perfil de mobilidade e resultado do escore - gráfico de barras empilhadas.png" alt="Figura 13 - Distribuição dos resultados do Escore Caprini por perfil de mobilidade" class="w-full h-auto rounded-lg border border-slate-200">
+                </div>
+
+                <textarea rows="4" class="w-full p-4 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Texto explicativo da Figura 13"></textarea>
             </div>
         </div>
 
