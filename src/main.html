@@ -28,11 +28,15 @@
                 </div>
             </div>
 
-            <div class="hidden md:flex space-x-1 text-sm font-medium">
+            <div class="hidden md:flex flex-wrap gap-1 text-sm font-medium">
                 <button onclick="switchTab('sumario')" id="tab-sumario" class="tab-btn active px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Visão Geral</button>
                 <button onclick="switchTab('perfil')" id="tab-perfil" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Perfil dos usuários</button>
                 <button onclick="switchTab('utilizacao')" id="tab-utilizacao" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Dados de utilização</button>
                 <button onclick="switchTab('calculadoras')" id="tab-calculadoras" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Calculadoras</button>
+                <button onclick="switchTab('regional')" id="tab-regional" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Frequência por Região</button>
+                <button onclick="switchTab('especialidades')" id="tab-especialidades" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Especialidades</button>
+                <button onclick="switchTab('referenciadores')" id="tab-referenciadores" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Referenciadores</button>
+                <button onclick="switchTab('instituicoes')" id="tab-instituicoes" class="tab-btn px-4 py-2 hover:bg-slate-800 rounded-t-md transition">Instituições</button>
                 
             </div>
         </div>
@@ -507,6 +511,96 @@
 
                   
 
+
+        <!-- Seção de Frequência por Região (UF) -->
+        <div id="sec-regional" class="section-block hidden">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Frequência de Utilização por Região</h2>
+                <p class="text-slate-600 text-justify">A análise regional permite identificar quais unidades federativas concentram maior volume de uso das calculadoras, auxiliando no direcionamento de esforços de divulgação e treinamento por região.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Uso das Calculadoras por UF (Top 10 estados)</h3>
+                <p class="text-slate-600 text-justify mb-4">O gráfico abaixo apresenta a distribuição do número de utilizações de cada calculadora (Caprini, RCOG, Pádua, Improve Bleeding e ImproveDD) nos dez estados brasileiros com maior volume de acessos ao aplicativo PREVTEV.</p>
+            </div>
+            <div class="chart-container" style="height:520px; max-height:560px;">
+                <canvas id="regionalChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Seção de Especialidades Médicas -->
+        <div id="sec-especialidades" class="section-block hidden">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Distribuição por Especialidade Médica</h2>
+                <p class="text-slate-600 text-justify">O perfil de especialidades dos profissionais de saúde cadastrados revela o alcance das calculadoras entre as diferentes áreas médicas, em especial aquelas com maior interface com o tromboembolismo venoso e com a saúde obstétrica.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Profissionais de Saúde por Especialidade</h3>
+                <p class="text-slate-600 text-justify mb-4">A distribuição abaixo considera os 335 profissionais de saúde cadastrados na plataforma. As especialidades ligadas à área vascular e obstétrica, como Cirurgia Vascular, Obstetrícia e Ginecologia, lideram o engajamento, refletindo a natureza das calculadoras disponíveis. O Score RCOG, voltado a gestantes e puérperas, explica a forte presença de Obstetras e Ginecologistas no uso do aplicativo.</p>
+            </div>
+            <div class="chart-container" style="height:460px; max-height:500px;">
+                <canvas id="especialidadesChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Seção de Referenciadores -->
+        <div id="sec-referenciadores" class="section-block hidden">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Referenciadores</h2>
+                <p class="text-slate-600 text-justify">Os representantes comerciais (referenciadores) são responsáveis por visitar os profissionais de saúde e indicar o uso do aplicativo PREVTEV. Esta análise avalia o desempenho de cada representante, segmentado por período (mês/ano).</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Desempenho por Representante</h3>
+                <p class="text-slate-600 text-justify mb-4">A tabela a seguir apresenta o volume de usos indicados por cada representante no período selecionado, incluindo o número de médicos ativos e as calculadoras mais utilizadas em sua região de atuação. Selecione um período específico ou visualize o acumulado geral.</p>
+                <div class="flex items-center gap-4 mb-6">
+                    <label for="periodoSelect" class="font-medium text-slate-700 text-sm">Filtrar por período:</label>
+                    <select id="periodoSelect" onchange="window.filterRefTable()" class="border border-slate-300 rounded-md px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="todos">Todos os períodos (acumulado)</option>
+                        <option value="Jul/2025">Jul/2025</option>
+                        <option value="Ago/2025">Ago/2025</option>
+                        <option value="Set/2025">Set/2025</option>
+                        <option value="Out/2025">Out/2025</option>
+                        <option value="Nov/2025">Nov/2025</option>
+                        <option value="Dez/2025">Dez/2025</option>
+                        <option value="Jan/2026">Jan/2026</option>
+                        <option value="Fev/2026">Fev/2026</option>
+                        <option value="Mar/2026">Mar/2026</option>
+                        <option value="Abr/2026">Abr/2026</option>
+                        <option value="Mai/2026">Mai/2026</option>
+                    </select>
+                </div>
+                <div class="overflow-x-auto">
+                    <table id="refTable" class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700">
+                                <th class="p-3 border-b font-semibold text-sm">Representante</th>
+                                <th class="p-3 border-b font-semibold text-sm text-center">UF</th>
+                                <th class="p-3 border-b font-semibold text-sm text-center">Período</th>
+                                <th class="p-3 border-b font-semibold text-sm text-center">Usos Indicados</th>
+                                <th class="p-3 border-b font-semibold text-sm text-center">Médicos Ativos</th>
+                                <th class="p-3 border-b font-semibold text-sm">Calculadoras Utilizadas</th>
+                            </tr>
+                        </thead>
+                        <tbody id="refTableBody">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção de Frequência por Instituição -->
+        <div id="sec-instituicoes" class="section-block hidden">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">Frequência de Uso por Instituição</h2>
+                <p class="text-slate-600 text-justify">A análise por instituição identifica os hospitais e clínicas que mais utilizam o aplicativo PREVTEV, possibilitando o fortalecimento de parcerias estratégicas e a identificação de oportunidades de expansão em outras unidades hospitalares.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
+                <h3 class="text-xl font-semibold mb-4">Hospitais e Clínicas com Maior Utilização (Top 10)</h3>
+                <p class="text-slate-600 text-justify mb-4">O gráfico a seguir destaca as dez instituições de saúde com maior volume de uso registrado do aplicativo PREVTEV, agrupando os acessos de todos os profissionais vinculados a cada unidade.</p>
+            </div>
+            <div class="chart-container" style="height:520px; max-height:560px;">
+                <canvas id="instituicoesChart"></canvas>
+            </div>
+        </div>
 
     </main>
 
